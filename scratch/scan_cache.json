@@ -1,0 +1,74 @@
+{
+  "45a87bef036faeed21aa4faa569db930": {
+    "data": {
+      "commonName": "Golden Barrel Cactus",
+      "scientificName": "Echinocactus grusonii",
+      "speciesClassification": {
+        "kingdom": "Plantae",
+        "family": "Cactaceae",
+        "genus": "Echinocactus",
+        "species": "grusonii"
+      },
+      "description": "The Golden Barrel Cactus is a species of cactus native to Mexico. It is known for its distinctive barrel-shaped body and bright yellow spines.",
+      "careInstructions": {
+        "light": "Provide bright, indirect light. Direct sunlight can cause burning.",
+        "water": "Water sparingly, allowing the soil to dry completely between waterings.",
+        "soil": "Use a well-draining cactus mix.",
+        "fertilizer": "Fertilize during the growing season (spring and summer) with a balanced, water-soluble fertilizer.",
+        "growthConditions": "Keep the temperature between 65°F and 75°F (18°C and 24°C)."
+      },
+      "funFact": "The Golden Barrel Cactus can live for up to 30 years in the wild.",
+      "isToxic": false,
+      "toxicityDetails": "Not toxic to humans or pets.",
+      "medicinalOrAgriculturalUses": "Not commonly used for medicinal or agricultural purposes.",
+      "matchScore": 100,
+      "confidenceScore": 100,
+      "similarPlants": [
+        {
+          "name": "Christmas Cactus",
+          "imageAlt": "A Christmas Cactus with red and pink flowers"
+        }
+      ],
+      "lowConfidenceDetails": null
+    },
+    "timestamp": 1779968845361
+  },
+  "03a8de3a5bb82459b4d3e1809ff3c392": {
+    "data": {
+      "commonName": "Bamboo",
+      "scientificName": "Bambusa vulgaris",
+      "speciesClassification": {
+        "kingdom": "Plantae",
+        "family": "Poaceae",
+        "genus": "Bambusa",
+        "species": "vulgaris"
+      },
+      "description": "Bamboo is a type of grass that is known for its rapid growth rate and versatility.",
+      "careInstructions": {
+        "light": "Bamboo prefers bright, indirect light but can tolerate low light conditions.",
+        "water": "Bamboo requires consistent moisture, but make sure not to overwater.",
+        "soil": "Bamboo prefers well-draining soil with a slightly acidic pH.",
+        "fertilizer": "Bamboo benefits from regular fertilization, especially during the growing season.",
+        "growthConditions": "Bamboo thrives in warm temperatures and high humidity."
+      },
+      "funFact": "Bamboo is one of the fastest-growing plants in the world, with some species growing up to 3 feet per day.",
+      "isToxic": false,
+      "toxicityDetails": "Bamboo is non-toxic to humans and pets.",
+      "medicinalOrAgriculturalUses": "Bamboo has been used for centuries in traditional medicine and is also used in construction and paper production.",
+      "matchScore": 100,
+      "confidenceScore": 100,
+      "similarPlants": [
+        {
+          "name": "Rice",
+          "imageAlt": "Rice plant"
+        },
+        {
+          "name": "Wheat",
+          "imageAlt": "Wheat plant"
+        }
+      ],
+      "lowConfidenceDetails": null
+    },
+    "timestamp": 1779968900333
+  }
+}
