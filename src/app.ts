@@ -4,6 +4,9 @@
 
 import express from 'express';
 import cors from 'cors';
+import path from 'path';
+import fs from 'fs';
+import { fileURLToPath } from 'url';
 import helmet from 'helmet';
 import compression from 'compression';
 import rateLimit from 'express-rate-limit';
@@ -79,6 +82,22 @@ app.use('/api/v1/collection',  collectionRoutes);
 app.use('/api/v1/scans',       scansRoutes);
 app.use('/api/v1/chat',        chatRoutes);
 app.use('/api/v1/tools',       toolsRoutes);
+
+// ─── SPA Static Files & Routing ────────────────
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const frontendDistPath = path.resolve(__dirname, '../../frontend/dist');
+
+if (fs.existsSync(frontendDistPath)) {
+  app.use(express.static(frontendDistPath));
+  app.get('*', (req, res, next) => {
+    // Avoid intercepting API / health / compatibility routes
+    if (req.path.startsWith('/api') || req.path.startsWith('/health')) {
+      return next();
+    }
+    res.sendFile(path.join(frontendDistPath, 'index.html'));
+  });
+}
 
 // ─── 404 Handler ──────────────────────────────
 app.use((_req, res) => {
