@@ -1,10 +1,10 @@
-# 🌱 Plantify Backend API (`@plantify/server`)
+#  Plantify Backend API (`@plantify/server`)
 
 > High-performance, scalable Node.js + Express + TypeScript backend powering the **Plantify** AI platform. Provides plant identification, disease diagnosis, botanical chat assistance, user collection management, and smart gardening utilities.
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 - **Runtime & Language:** Node.js (ESM), TypeScript (~5.8)
 - **Framework:** Express.js v4
@@ -15,7 +15,7 @@
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 platify_backend/
@@ -40,14 +40,14 @@ platify_backend/
 
 ---
 
-## 📋 API Endpoints Reference
+##  API Endpoints Reference
 
-### 🌐 System & Health
+###  System & Health
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `GET` | `/health` | Server uptime, timestamp, environment status |
 
-### 🔐 Authentication (`/api/v1/auth`)
+###  Authentication (`/api/v1/auth`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/api/v1/auth/signup` | Register a new user profile |
@@ -55,7 +55,7 @@ platify_backend/
 | `POST` | `/api/v1/auth/refresh` | Refresh JWT authentication token |
 | `GET` | `/api/v1/auth/me` | Fetch active user profile |
 
-### 🌿 Plant AI & Identification (`/api/v1/plants`)
+###  Plant AI & Identification (`/api/v1/plants`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/api/v1/plants/identify` | AI image identification of plant species |
@@ -63,7 +63,7 @@ platify_backend/
 | `GET` | `/api/v1/plants` | Query plant database |
 | `GET` | `/api/v1/plants/:id` | Get detailed plant care specs |
 
-### 🪴 User Collection (`/api/v1/collection`)
+###  User Collection (`/api/v1/collection`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/v1/collection` | List user's saved plants |
@@ -77,12 +77,12 @@ platify_backend/
 | `GET` | `/api/v1/scans` | Fetch history of plant scans |
 | `GET` | `/api/v1/scans/:id` | Get detailed scan report |
 
-### 💬 Botanical AI Chat (`/api/v1/chat`)
+###  Botanical AI Chat (`/api/v1/chat`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/api/v1/chat` | Send prompt to Botanical AI care assistant |
 
-### 🛠️ Smart Gardening Tools (`/api/v1/tools`)
+###  Smart Gardening Tools (`/api/v1/tools`)
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
 | `POST` | `/api/v1/tools/light-meter` | Estimate light requirements |
@@ -92,7 +92,7 @@ platify_backend/
 
 ---
 
-## 🛠️ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -137,11 +137,11 @@ SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
 VITE_API_URL=http://localhost:8000/api/v1
 ```
 
-> ⚠️ **Security Note:** Never commit your `.env` file to version control. It is ignored by `.gitignore`.
+>  **Security Note:** Never commit your `.env` file to version control. It is ignored by `.gitignore`.
 
 ---
 
-## 🏃 Running the Application
+##  Running the Application
 
 ### Development Mode
 
@@ -170,7 +170,7 @@ node check-db.js
 
 ---
 
-## 🛡️ Security & Best Practices
+##  Security & Best Practices
 
 - **Security Headers:** Configured via `helmet` to protect against cross-site scripting (XSS), clickjacking, and mime-sniffing.
 - **Strict CORS Policy:** Restricted origins based on environment settings.
